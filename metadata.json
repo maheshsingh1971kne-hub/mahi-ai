@@ -1,0 +1,7 @@
+{
+  "name": "Mahi - Emotional Companion",
+  "description": "A deeply caring, emotionally intelligent AI companion named Mahi.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
